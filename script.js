@@ -83,7 +83,7 @@ const bords = [
   },
   {
     image: "./borden/22.png",
-    betekenis: "Gesloten voor motorvoertuigen op meer dan twee wielen)",
+    betekenis: "Gesloten voor motorvoertuigen op meer dan twee wielen",
     questions: [
       {
         question: "Geldt ook voor een motor met een zijspan",
@@ -215,7 +215,7 @@ const bords = [
     questions: [
       {
         question: "Mag je op die weg rijden?",
-        answer: "Je mag op weg met 'gevaarlijke stoffen' bord rijden",
+        answer: "Je mag op weg met gevaarlijke stoffen bord rijden",
       },
     ]
   },
@@ -314,7 +314,7 @@ const bords = [
     betekenis: "Matrixbord Fileverkeer",
   },
   {
-    image: "./borden/53.png",
+    image: "./borden/54.png",
     betekenis: "Matrixbord vertraging",
     questions: [
       {
