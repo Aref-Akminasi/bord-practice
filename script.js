@@ -374,7 +374,7 @@ const bords = [
     ]
   },
    {
-    image: "./borden/61.jpg",
+    image: "./borden/61.png",
     betekenis: "Motorvoertuigen met een beperkte snelheid",
     questions: [
       {
@@ -391,6 +391,8 @@ const imageElement = document.getElementById("bord-image");
 const betekenisElement = document.getElementById("betekenis");
 const questionsListElement = document.getElementById("questions-list");
 const nextBtn = document.getElementById("next");
+const lengthElement = document.getElementById("length");
+const originalLength = bords.length;
 
 function InitBord() {
   const bord = getRandomBord();
@@ -404,6 +406,7 @@ function InitBord() {
         <li class="answer blur" onclick="revealAnswer(this, '${q.answer}')">#####</li>
       </ul>`;
   });
+  lengthElement.innerHTML = `(${originalLength - (bords.length)} / ${originalLength})`;
 }
 
 function getRandomBord() {
