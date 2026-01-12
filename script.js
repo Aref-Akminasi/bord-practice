@@ -373,6 +373,16 @@ const bords = [
       },
     ]
   },
+   {
+    image: "./borden/61.jpg",
+    betekenis: "Motorvoertuigen met een beperkte snelheid",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Dit bord zie je niet op de weg, maar op de achterkant van de motorvoertuigen met beperkte snelheid",
+      },
+    ]
+  },
 ];
 
 
