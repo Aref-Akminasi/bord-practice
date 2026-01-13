@@ -383,6 +383,190 @@ const bords = [
       },
     ]
   },
+  {
+    image: "./borden/62.png",
+    betekenis: "Maximumsnelheid 50 km/u",
+  },
+  {
+    image: "./borden/63.png",
+    betekenis: "Adviessnelheid 50 km/u",
+  },
+  {
+    image: "./borden/64.png",
+    betekenis: "Maximumsnelheid 100 km/u",
+  },
+  {
+    image: "./borden/65.png",
+    betekenis: "Deze rijstrook gaat sluiten, ga naar de rechter rijbaan",
+  },
+  {
+    image: "./borden/66.png",
+    betekenis: "Deze rijstrook is gesloten, verboden voor verkeer",
+  },
+  {
+    image: "./borden/67.png",
+    betekenis: "Deze rijstrook is open voor verkeer",
+  },
+  {
+    image: "./borden/68.png",
+    betekenis: "Voorrangsweg",
+  },
+  {
+    image: "./borden/69.png",
+    betekenis: "Afbuigende voorrangsweg bij kruispunt",
+  },
+  {
+    image: "./borden/70.png",
+    betekenis: "Gesloten voor fietsen en gehandicaptvoertuigen zonder motor",
+  },
+  {
+    image: "./borden/71.png",
+    betekenis: "Gesloten voor fietsen, bromfietsen en gehandicaptvoertuigen zonder motor",
+  },
+  {
+    image: "./borden/72.png",
+    betekenis: "Gesloten voor bromfietsen, snorfietsen en gehandicaptvoertuigen met werkende motor",
+  },
+  {
+    image: "./borden/73.png",
+    betekenis: "Gesloten voor voertuigen (inclusief lading) langer dan aangegeven op het bord",
+  },
+  {
+    image: "./borden/74.png",
+    betekenis: "Gesloten voor voertuigen (inclusief lading) breder dan aangegeven op het bord",
+  },
+  {
+    image: "./borden/75.png",
+    betekenis: "Gesloten voor voertuigen (inclusief lading) hoger dan aangegeven op het bord",
+  },
+  {
+    image: "./borden/76.png",
+    betekenis: "Gesloten voor personen- en bedrijfsauto's of vrachtwagen met een dieselmotor vanwege milieuzone",
+  },
+  {
+    image: "./borden/77.png",
+    betekenis: "Begin milieuzone voor voertuigen met emissieklasse 3 en hoger",
+  },
+  {
+    image: "./borden/78.png",
+    betekenis: "Gesloten voor voertuigen zwaarder dan 5,4 ton",
+  },
+  {
+    image: "./borden/79.png",
+    betekenis: "Keerverbod",
+  },
+  {
+    image: "./borden/80.png",
+    betekenis: "Stoppen en halthouden",
+  },
+  {
+    image: "./borden/81.png",
+    betekenis: "Rijbaan of rijstrook alleen voor vrachtwagens",
+  },
+  {
+    image: "./borden/82.png",
+    betekenis: "Weg gesloten in beide richtingen",
+  },
+  {
+    image: "./borden/83.png",
+    betekenis: "Weg gesloten in beide richtingen",
+  },
+  {
+    image: "./borden/84.png",
+    betekenis: "Doorgaande rijstroken met einde rijstrook links",
+  },
+  {
+    image: "./borden/85.png",
+    betekenis: "Doorgaande rijstroken met splitsting naar rechts",
+  },
+  {
+    image: "./borden/86.png",
+    betekenis: "Bromfietsers moeten naar links",
+  },
+  {
+    image: "./borden/87.png",
+    betekenis: "Snorfietsers moeten naar links",
+  },
+  {
+    image: "./borden/88.png",
+    betekenis: "Verbod voor motorvoertuigen om elkaar in te halen",
+  },
+  {
+    image: "./borden/89.png",
+    betekenis: "Verbod voor vrachtwagens om motorvoertuigen in te halen",
+  },
+  {
+    image: "./borden/90.png",
+    betekenis: "Waarschuwing voor tegenliggers",
+  },
+  {
+    image: "./borden/91.png",
+    betekenis: "Waarschuwing voor verkeerslichten",
+  },
+  {
+    image: "./borden/92.png",
+    betekenis: "Waarschuwing voor fietsers en bromfietsers",
+  },
+  {
+    image: "./borden/93.png",
+    betekenis: "Waarschuwing voor losliggende stenen",
+  },
+  {
+    image: "./borden/94.png",
+    betekenis: "Waarschuwing voor een voetgangersoversteekplaats",
+  },
+  {
+    image: "./borden/95.png",
+    betekenis: "Waarschuwing voor voetgangers",
+  },
+  {
+    image: "./borden/96.png",
+    betekenis: "Waarschuwing voor een beweegbare brug",
+  },
+  {
+    image: "./borden/97.png",
+    betekenis: "Waarschuwing voor een kade of rivieroever",
+  },
+  {
+    image: "./borden/98.png",
+    betekenis: "Waarschuwing de aard van het gevaar staat aangegeven op een onderbord",
+  },
+  {
+    image: "./borden/99.png",
+    betekenis: "Waarschuwing verkeersdrempel",
+  },
+  {
+    image: "./borden/100.png",
+    betekenis: "Waarschuwing slecht wegdek",
+  },
+  {
+    image: "./borden/101.png",
+    betekenis: "Waarschuwing voor een overweg met enkelspoor zonder slagbomen",
+  },
+  {
+    image: "./borden/102.png",
+    betekenis: "Waarschuwing voor een overweg met twee of meer sporen zonder slagbomen",
+  },
+  {
+    image: "./borden/103.png",
+    betekenis: "Splitsing autosnelweg",
+  },
+  {
+    image: "./borden/104.png",
+    betekenis: "Onderbroken of smalle vluchtstrook",
+  },
+  {
+    image: "./borden/105.png",
+    betekenis: "Bocht naar links",
+  },
+  {
+    image: "./borden/106.png",
+    betekenis: "Uitgang of afrit autosnelweg",
+  },
+  {
+    image: "./borden/107.png",
+    betekenis: "Uitwijkroute naar rechts",
+  },
 ];
 
 
