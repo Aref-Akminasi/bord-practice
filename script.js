@@ -6,6 +6,12 @@ const bords = [
   {
     image: "./borden/9.png",
     betekenis: "Stop; verleen voorrang aan bestuurders op de kruisende weg",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Geef voetgangers niet voorrang, ook als je moet stoppen",
+      },
+    ],
   },
   {
     image: "./borden/10.png",
@@ -518,6 +524,12 @@ const bords = [
   {
     image: "./borden/95.png",
     betekenis: "Waarschuwing voor voetgangers",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Geef voetgangers geen voorrang hierbij",
+      },
+    ]
   },
   {
     image: "./borden/96.png",
