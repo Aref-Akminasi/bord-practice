@@ -23,7 +23,8 @@ const bords = [
   },
   {
     image: "./borden/12.png",
-    betekenis: "Gesloten voor: trekkers, fietsen, snorfietsen, bromfietsen, brommobielen, en gehandicaptenvoertuigen, ruiters, vee,",
+    betekenis:
+      "Gesloten voor: trekkers, fietsen, snorfietsen, bromfietsen, brommobielen, en gehandicaptenvoertuigen, ruiters, vee,",
   },
   {
     image: "./borden/13.png",
@@ -38,7 +39,8 @@ const bords = [
     betekenis: "Groot wild",
     questions: [
       {
-        question: "Wanneer is het risico het grootst dat groot wild oversteekt?",
+        question:
+          "Wanneer is het risico het grootst dat groot wild oversteekt?",
         answer: "In het donker",
       },
       {
@@ -58,22 +60,23 @@ const bords = [
   {
     image: "./borden/17.png",
     betekenis: "File",
-     questions: [
+    questions: [
       {
-        question: "Word je hier gewaarschuwd voor langzaam rijdende voertuigen?",
+        question:
+          "Word je hier gewaarschuwd voor langzaam rijdende voertuigen?",
         answer: "Ja",
       },
-    ]
+    ],
   },
   {
     image: "./borden/18.png",
     betekenis: "in- en uitschuifbare paal",
-     questions: [
+    questions: [
       {
         question: "Word je hier gewaarschuwd voor een verkeersdrempel?",
         answer: "Nee",
       },
-    ]
+    ],
   },
   {
     image: "./borden/19.png",
@@ -95,11 +98,12 @@ const bords = [
         question: "Geldt ook voor een motor met een zijspan",
         answer: "Ja",
       },
-    ]
+    ],
   },
   {
     image: "./borden/23.png",
-    betekenis: "Eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    betekenis:
+      "Eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
   },
   {
     image: "./borden/24.png",
@@ -113,7 +117,7 @@ const bords = [
         question: "Waar waarschuwt dit bord je voor?",
         answer: "Een glad wegdek",
       },
-    ]
+    ],
   },
   {
     image: "./borden/26.png",
@@ -123,7 +127,7 @@ const bords = [
         question: "Geldt deze waarschuwing alleen bij hevige regenval?",
         answer: "Nee",
       },
-    ]
+    ],
   },
   {
     image: "./borden/27.png",
@@ -133,7 +137,7 @@ const bords = [
         question: "Geldt deze waarschuwing alleen als de weg nat is?",
         answer: "Nee",
       },
-    ]
+    ],
   },
   {
     image: "./borden/28.png",
@@ -147,7 +151,7 @@ const bords = [
         question: "Waar kun je dit waarschuwingsbord tegen komen?",
         answer: "Autosnelweg",
       },
-    ]
+    ],
   },
   {
     image: "./borden/29.png",
@@ -157,7 +161,7 @@ const bords = [
         question: "Wat moet je doen bij een steile daling?",
         answer: "Terugschakelen",
       },
-    ]
+    ],
   },
   {
     image: "./borden/30.png",
@@ -175,17 +179,19 @@ const bords = [
         question: "Waar staat het nummer voor?",
         answer: "Lengte van de tunnel",
       },
-    ]
+    ],
   },
   {
     image: "./borden/33.png",
     betekenis: "Overweg over 80/160/240",
     questions: [
       {
-        question: "Hoe kunnen wij weten aan welke kant van de weg deze bord staat?",
-        answer: "Onderkant van de lijn wijst naar de weg, zo kan je achterhalen aan welke kant van de weg (link/rechts) dit bord staat",
+        question:
+          "Hoe kunnen wij weten aan welke kant van de weg deze bord staat?",
+        answer:
+          "Onderkant van de lijn wijst naar de weg, zo kan je achterhalen aan welke kant van de weg (link/rechts) dit bord staat",
       },
-    ]
+    ],
   },
   {
     image: "./borden/34.png",
@@ -194,8 +200,8 @@ const bords = [
       {
         question: "Wat moet je doen?",
         answer: "Uitwijken voor tegenliggers",
-      }
-    ]
+      },
+    ],
   },
   {
     image: "./borden/35.png",
@@ -205,7 +211,7 @@ const bords = [
         question: "Kun je eerst een bocht naar rechts verwachten?",
         answer: "Nee",
       },
-    ]
+    ],
   },
   {
     image: "./borden/36.png",
@@ -217,13 +223,14 @@ const bords = [
   },
   {
     image: "./borden/38.png",
-    betekenis: "Vrachtwagens die gevaarlijke stoffen vervoeren, zijn verplicht deze rijstrook te gebruiken",
+    betekenis:
+      "Vrachtwagens die gevaarlijke stoffen vervoeren, zijn verplicht deze rijstrook te gebruiken",
     questions: [
       {
         question: "Mag je op die weg rijden?",
         answer: "Je mag op weg met gevaarlijke stoffen bord rijden",
       },
-    ]
+    ],
   },
   {
     image: "./borden/39.png",
@@ -235,27 +242,30 @@ const bords = [
   },
   {
     image: "./borden/41.png",
-    betekenis: "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
+    betekenis:
+      "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
     questions: [
       {
         question: "Geeft dit bord een wegversmalling aan?",
         answer: "Ja",
       },
-    ]
+    ],
   },
   {
     image: "./borden/42.png",
-    betekenis: "Bestuurders uit tegengestelde richting moeten verkeer dat van deze richting nadert voor laten gaan",
+    betekenis:
+      "Bestuurders uit tegengestelde richting moeten verkeer dat van deze richting nadert voor laten gaan",
   },
   {
     image: "./borden/43.png",
     betekenis: "Bocht naar links",
     questions: [
-       {
+      {
         question: "Note:",
-        answer: "Bij dit bord moet je extra rekening houden met tegenliggers dan bij een bord met bocht naar rechtss",
+        answer:
+          "Bij dit bord moet je extra rekening houden met tegenliggers dan bij een bord met bocht naar rechtss",
       },
-    ]
+    ],
   },
   {
     image: "./borden/44.png",
@@ -273,7 +283,7 @@ const bords = [
         question: "Wanneer mag je vluchthaven gebruiken?",
         answer: "Op vluchthaven mag je staan alleen in geval van nood",
       },
-    ]
+    ],
   },
   {
     image: "./borden/47.png",
@@ -283,17 +293,19 @@ const bords = [
         question: "Note:",
         answer: "Maar geldt niet voor de maximumsnelheden",
       },
-    ]
+    ],
   },
   {
     image: "./borden/48.png",
-    betekenis: "Einde van alle op een elektronisch signaleringsbord aangegeven verboden",
+    betekenis:
+      "Einde van alle op een elektronisch signaleringsbord aangegeven verboden",
     questions: [
       {
         question: "Note:",
-        answer: "Geldt ook als de maximumsnelheid op de matrixbord is eerder aangegeven dan geldt dat niet meer",
+        answer:
+          "Geldt ook als de maximumsnelheid op de matrixbord is eerder aangegeven dan geldt dat niet meer",
       },
-    ]
+    ],
   },
   {
     image: "./borden/49.png",
@@ -301,9 +313,10 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Het verschil tussen deze twee borden is dat je bij het ronde borden (verplicht rijrichting) altijd een tegenligger verwachten",
+        answer:
+          "Het verschil tussen deze twee borden is dat je bij het ronde borden (verplicht rijrichting) altijd een tegenligger verwachten",
       },
-    ]
+    ],
   },
   {
     image: "./borden/50.png",
@@ -311,9 +324,10 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Geel weg omleidingsbord. Bij gele weg omleidingsborden, mag alles, gebeurt alles, en kan je alles verwachten",
+        answer:
+          "Geel weg omleidingsbord. Bij gele weg omleidingsborden, mag alles, gebeurt alles, en kan je alles verwachten",
       },
-    ]
+    ],
   },
   {
     image: "./borden/53.png",
@@ -325,9 +339,10 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Om te achterhalen welke weg meer vertraging heeft moet je niet de cijfers bij elkaar tellen, maar kijken wat na het plusje staat",
+        answer:
+          "Om te achterhalen welke weg meer vertraging heeft moet je niet de cijfers bij elkaar tellen, maar kijken wat na het plusje staat",
       },
-    ]
+    ],
   },
   {
     image: "./borden/55.svg",
@@ -335,9 +350,10 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Als snelheid op de matrixborden staat, dan is dat de maximumsnelheid. Matrixborden geven nooit een advies snelheid.",
+        answer:
+          "Als snelheid op de matrixborden staat, dan is dat de maximumsnelheid. Matrixborden geven nooit een advies snelheid.",
       },
-    ]
+    ],
   },
   {
     image: "./borden/57.jpg",
@@ -347,7 +363,7 @@ const bords = [
         question: "Note:",
         answer: "Geeft aan dat 4 rijstroken worden gemerged tot 3 rijstroken",
       },
-    ]
+    ],
   },
   {
     image: "./borden/58.jpg",
@@ -355,19 +371,21 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Als dit op de weg staat dan moet een ruiter gebruik maken van het pad en niet van de rijbaan",
+        answer:
+          "Als dit op de weg staat dan moet een ruiter gebruik maken van het pad en niet van de rijbaan",
       },
-    ]
+    ],
   },
   {
     image: "./borden/59.jpg",
     betekenis: "Woonerf",
     questions: [
       {
-        question: "Wie mogen binnen een erf de weg over de volle breedte gebruiken?",
+        question:
+          "Wie mogen binnen een erf de weg over de volle breedte gebruiken?",
         answer: "Voetgangers",
       },
-    ]
+    ],
   },
   {
     image: "./borden/60.jpg",
@@ -377,17 +395,18 @@ const bords = [
         question: "Geeft dit bord een maximale snelheid aan?",
         answer: "Ja 50km/h",
       },
-    ]
+    ],
   },
-   {
+  {
     image: "./borden/61.png",
     betekenis: "Motorvoertuigen met een beperkte snelheid",
     questions: [
       {
         question: "Note:",
-        answer: "Dit bord zie je niet op de weg, maar op de achterkant van de motorvoertuigen met beperkte snelheid",
+        answer:
+          "Dit bord zie je niet op de weg, maar op de achterkant van de motorvoertuigen met beperkte snelheid",
       },
-    ]
+    ],
   },
   {
     image: "./borden/62.png",
@@ -427,27 +446,33 @@ const bords = [
   },
   {
     image: "./borden/71.png",
-    betekenis: "Gesloten voor fietsen, bromfietsen en gehandicaptvoertuigen zonder motor",
+    betekenis:
+      "Gesloten voor fietsen, bromfietsen en gehandicaptvoertuigen zonder motor",
   },
   {
     image: "./borden/72.png",
-    betekenis: "Gesloten voor bromfietsen, snorfietsen en gehandicaptvoertuigen met werkende motor",
+    betekenis:
+      "Gesloten voor bromfietsen, snorfietsen en gehandicaptvoertuigen met werkende motor",
   },
   {
     image: "./borden/73.png",
-    betekenis: "Gesloten voor voertuigen (inclusief lading) langer dan aangegeven op het bord",
+    betekenis:
+      "Gesloten voor voertuigen (inclusief lading) langer dan aangegeven op het bord",
   },
   {
     image: "./borden/74.png",
-    betekenis: "Gesloten voor voertuigen (inclusief lading) breder dan aangegeven op het bord",
+    betekenis:
+      "Gesloten voor voertuigen (inclusief lading) breder dan aangegeven op het bord",
   },
   {
     image: "./borden/75.png",
-    betekenis: "Gesloten voor voertuigen (inclusief lading) hoger dan aangegeven op het bord",
+    betekenis:
+      "Gesloten voor voertuigen (inclusief lading) hoger dan aangegeven op het bord",
   },
   {
     image: "./borden/76.png",
-    betekenis: "Gesloten voor personen- en bedrijfsauto's of vrachtwagen met een dieselmotor vanwege milieuzone",
+    betekenis:
+      "Gesloten voor personen en bedrijfsautos of vrachtwagen met een dieselmotor vanwege milieuzone",
   },
   {
     image: "./borden/77.png",
@@ -529,7 +554,7 @@ const bords = [
         question: "Note:",
         answer: "Geef voetgangers geen voorrang hierbij",
       },
-    ]
+    ],
   },
   {
     image: "./borden/96.png",
@@ -541,7 +566,8 @@ const bords = [
   },
   {
     image: "./borden/98.png",
-    betekenis: "Waarschuwing de aard van het gevaar staat aangegeven op een onderbord",
+    betekenis:
+      "Waarschuwing de aard van het gevaar staat aangegeven op een onderbord",
   },
   {
     image: "./borden/99.png",
@@ -557,7 +583,8 @@ const bords = [
   },
   {
     image: "./borden/102.png",
-    betekenis: "Waarschuwing voor een overweg met twee of meer sporen zonder slagbomen",
+    betekenis:
+      "Waarschuwing voor een overweg met twee of meer sporen zonder slagbomen",
   },
   {
     image: "./borden/103.png",
@@ -581,8 +608,6 @@ const bords = [
   },
 ];
 
-
-
 const imageElement = document.getElementById("bord-image");
 const betekenisElement = document.getElementById("betekenis");
 const questionsListElement = document.getElementById("questions-list");
@@ -602,7 +627,9 @@ function InitBord() {
         <li class="answer blur" onclick="revealAnswer(this, '${q.answer}')">#####</li>
       </ul>`;
   });
-  lengthElement.innerHTML = `(${originalLength - (bords.length)} / ${originalLength})`;
+  lengthElement.innerHTML = `(${
+    originalLength - bords.length
+  } / ${originalLength})`;
 }
 
 function getRandomBord() {
