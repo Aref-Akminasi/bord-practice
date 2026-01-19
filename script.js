@@ -500,7 +500,7 @@ const bords = [
   },
   {
     image: "./borden/83.png",
-    betekenis: "Weg gesloten in beide richtingen",
+    betekenis: "Inrijden toegestaan",
   },
   {
     image: "./borden/84.png",
@@ -605,6 +605,89 @@ const bords = [
   {
     image: "./borden/107.png",
     betekenis: "Uitwijkroute naar rechts",
+  },
+  {
+    image: "./borden/108.png",
+    betekenis: "Hoge temperatuur of weinig koelvloeistof",
+    questions: [
+      {
+        question: "Bijbehorende examenvraag:",
+        answer: "Welk symbool geeft aan dat de motor oververhit is?",
+      },
+    ],
+  },
+  {
+    image: "./borden/109.png",
+    betekenis: "Storing ABS systeem",
+    questions: [
+      {
+        question: "Bijbehorende examenvraag:",
+        answer: "Welk symbool heeft met remmen te maken?",
+      },
+      {
+        question: "Wat is het voordeel van het anti-blokkeringsssysteem (ABS)?",
+        answer: "Het houdt de auto bestuurbaar bij hard remmen",
+      },
+      {
+        question: "Note:",
+        answer:
+          "Als dit lampje rood brandt dan hoef je niet direct te stoppen, maar het betekent dat de ABS niet werkt",
+      },
+    ],
+  },
+  {
+    image: "./borden/110.png",
+    betekenis: "Motorprobleem",
+  },
+  {
+    image: "./borden/111.png",
+    betekenis: "Accu probleem",
+  },
+  {
+    image: "./borden/112.png",
+    betekenis: "Te weinig of geen motorolie",
+    questions: [
+      {
+        question:
+          "Wanneer kan het niveau van de motorolie het beste gecontroleerd worden?",
+        answer: "Alleen bij een koude motor",
+      },
+    ],
+  },
+  {
+    image: "./borden/113.png",
+    betekenis: "Weinig of geen brandstof",
+  },
+  {
+    image: "./borden/114.png",
+    betekenis: "Lage bandenspanning",
+  },
+  {
+    image: "./borden/115.png",
+    betekenis: "Achterruitverwarming staat aan",
+  },
+  {
+    image: "./borden/116.png",
+    betekenis: "Voorruitverwarming staat aan",
+  },
+  {
+    image: "./borden/117.png",
+    betekenis: "Cruisecontrol",
+    questions: [
+      {
+        question: "Wat is het nadeel van cruisecontrol?",
+        answer:
+          "Het rijden wordt makkelijker waardoor oplettendheid kan verminderen",
+      },
+    ],
+  },
+  {
+    image: "./borden/118.png",
+    betekenis: "Ruitenwissers staan aan",
+  },
+  {
+    image: "./borden/119.png",
+    betekenis: "Start-stop inschakelen",
   },
 ];
 
