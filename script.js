@@ -423,6 +423,12 @@ const bords = [
   {
     image: "./borden/65.png",
     betekenis: "Deze rijstrook gaat sluiten, ga naar de rechter rijbaan",
+    questions: [
+      {
+        question: "Word je hier gewaarschuwd voor een afgesloten rijstrook?",
+        answer: "Ja",
+      },
+    ],
   },
   {
     image: "./borden/66.png",
@@ -521,6 +527,12 @@ const bords = [
   {
     image: "./borden/88.png",
     betekenis: "Verbod voor motorvoertuigen om elkaar in te halen",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Hier mogen motorvoertuigen elkaar niet inhalen. Voor een brommobiel gelden dezelfde verkeersregels als voor een motorvoertuig, ook al is het geen motorvoertuig, dus je mag bij dit bord geen brommobiel inhalen.",
+      },
+    ],
   },
   {
     image: "./borden/89.png",
@@ -614,6 +626,10 @@ const bords = [
         question: "Bijbehorende examenvraag:",
         answer: "Welk symbool geeft aan dat de motor oververhit is?",
       },
+      {
+        question: "Wanneer kan je de vloeistof controleren?",
+        answer: "Voor de aanvang van het rit",
+      },
     ],
   },
   {
@@ -688,6 +704,16 @@ const bords = [
   {
     image: "./borden/119.png",
     betekenis: "Start-stop inschakelen",
+  },
+  {
+    image: "./borden/120.jpg",
+    betekenis: "Hier mag je niet inrijden als je een aanhanger achter je (vracht-) auto hebt.",
+    questions: [
+      {
+        question: "Geldt dit bord ook als je een auto sleept?",
+        answer: "Ja",
+      },
+    ],
   },
 ];
 
