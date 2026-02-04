@@ -530,7 +530,8 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Hier mogen motorvoertuigen elkaar niet inhalen. Voor een brommobiel gelden dezelfde verkeersregels als voor een motorvoertuig, ook al is het geen motorvoertuig, dus je mag bij dit bord geen brommobiel inhalen.",
+        answer:
+          "Hier mogen motorvoertuigen elkaar niet inhalen. Voor een brommobiel gelden dezelfde verkeersregels als voor een motorvoertuig, ook al is het geen motorvoertuig, dus je mag bij dit bord geen brommobiel inhalen.",
       },
     ],
   },
@@ -707,11 +708,22 @@ const bords = [
   },
   {
     image: "./borden/120.jpg",
-    betekenis: "Hier mag je niet inrijden als je een aanhanger achter je (vracht-) auto hebt.",
+    betekenis:
+      "Hier mag je niet inrijden als je een aanhanger achter je (vracht-) auto hebt.",
     questions: [
       {
         question: "Geldt dit bord ook als je een auto sleept?",
         answer: "Ja",
+      },
+    ],
+  },
+  {
+    image: "./borden/121.jpg",
+    betekenis: "Einde woonerf",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Bij dit bord moet je voetgangers voor laten gaan",
       },
     ],
   },
