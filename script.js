@@ -316,6 +316,11 @@ const bords = [
         answer:
           "Het verschil tussen deze twee borden is dat je bij het ronde borden (verplicht rijrichting) altijd een tegenligger verwachten",
       },
+      {
+        question: "Bij welke bord moet je verplicht rechtdoor rijden?",
+        answer:
+          "Bij het ronde bord (verplicht rijrichting) moet je verplicht rechtdoor rijden.",
+      },
     ],
   },
   {
@@ -723,7 +728,23 @@ const bords = [
     questions: [
       {
         question: "Note:",
-        answer: "Bij dit bord moet je voetgangers voor laten gaan",
+        answer:
+          "Bij het verlaten van een woonerf (einde woonerf) moet je voorrang verlenen aan al het overige weggebruikers op de weg die je oprijdt (ook aan voetgangers)",
+      },
+    ],
+  },
+  {
+    image: "./borden/122.png",
+    betekenis: "Uitwijkplaats links van de weg",
+  },
+  {
+    image: "./borden/123.jpg",
+    betekenis: "Waarschuwing voor bestuurders van beide kanten",
+    questions: [
+      {
+        question: "Note:",
+        answer:
+          "Als je dit bord ziet onder een STOP bord, dan betekent het niet dat de STOP alleen voor de fietsers en snorfietsers geldt, maar dit bord is een extra waarschuwing",
       },
     ],
   },
