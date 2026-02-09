@@ -748,6 +748,11 @@ const bords = [
       },
     ],
   },
+  {
+    image: "./borden/124.png",
+    betekenis:
+      "Bij dit bord moet je niet verplicht naar links, het is niet eenrichtingsbord",
+  },
 ];
 
 const imageElement = document.getElementById("bord-image");
