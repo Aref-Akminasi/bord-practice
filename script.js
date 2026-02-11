@@ -664,6 +664,13 @@ const bords = [
   {
     image: "./borden/111.png",
     betekenis: "Accu probleem",
+    questions: [
+      {
+        question:
+          "Note",
+        answer: "Dit symbool staat voor zowel de accu en dynamo",
+      },
+    ],
   },
   {
     image: "./borden/112.png",
