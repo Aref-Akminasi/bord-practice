@@ -321,6 +321,10 @@ const bords = [
         answer:
           "Bij het ronde bord (verplicht rijrichting) moet je verplicht rechtdoor rijden.",
       },
+      {
+        question: "Bij welke kant van een eenrichtingsweg mag je parkeren?",
+        answer: "Aan beide richtingen",
+      },
     ],
   },
   {
@@ -666,8 +670,7 @@ const bords = [
     betekenis: "Accu probleem",
     questions: [
       {
-        question:
-          "Note",
+        question: "Note",
         answer: "Dit symbool staat voor zowel de accu en dynamo",
       },
     ],
