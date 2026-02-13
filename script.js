@@ -191,6 +191,12 @@ const bords = [
         answer:
           "Onderkant van de lijn wijst naar de weg, zo kan je achterhalen aan welke kant van de weg (link/rechts) dit bord staat",
       },
+      {
+        question:
+          "Aan welke kant rij je dit verkeersbord voorbij?",
+        answer:
+          "Met andere woorden: waar is je auto geplaatst als je het bord voorbij rijdt?",
+      },
     ],
   },
   {
@@ -563,6 +569,12 @@ const bords = [
   {
     image: "./borden/93.png",
     betekenis: "Waarschuwing voor losliggende stenen",
+    questions: [
+      {
+        question: "Note:",
+        answer: "Je kan op deze weg ook nog slipgevaar verwachten",
+      },
+    ],
   },
   {
     image: "./borden/94.png",
@@ -762,6 +774,35 @@ const bords = [
     image: "./borden/124.png",
     betekenis:
       "Bij dit bord moet je niet verplicht naar links, het is niet eenrichtingsbord",
+  },
+  {
+    image: "./borden/125.png",
+    betekenis:
+      "Parkeerverbod / Stilstaanverbod",
+      questions: [
+      {
+        question: "Welke bord geeft een parkeerverbod aan?",
+        answer:
+          "Alleen bord met 1 streep ",
+      },
+    ],
+  },
+  {
+    image: "./borden/126.png",
+    betekenis:
+      "Het is koud (heeft niks te maken met koelvloeistof)",
+  },
+  {
+    image: "./borden/127.png",
+    betekenis:
+      "Bromfietsers moeten naar rechts",
+      questions: [
+      {
+        question: "Note:",
+        answer:
+          "Bij dit bord verlaten de bromfietsers de rijbaan, en gaan rijden op de fietspad. Dus na dit bord kan je geen bromfietsers meer verwachten op de rijbaan",
+      },
+    ],
   },
 ];
 
