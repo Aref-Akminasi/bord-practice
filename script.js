@@ -397,7 +397,7 @@ const bords = [
     questions: [
       {
         question:
-          "Wie mogen binnen een erf de weg over de volle breedte gebruiken?",
+          "Wie mogen binnen een erf de weg (de rijbaan) over de volle breedte gebruiken?",
         answer: "Voetgangers",
       },
     ],
@@ -803,6 +803,11 @@ const bords = [
           "Bij dit bord verlaten de bromfietsers de rijbaan, en gaan rijden op de fietspad. Dus na dit bord kan je geen bromfietsers meer verwachten op de rijbaan",
       },
     ],
+  },
+  {
+    image: "./borden/128.png",
+    betekenis:
+      "Dit is geen verplichte fietspad, dus jij kan ook nog fietsen op de rijbaan verwachten",
   },
 ];
 
