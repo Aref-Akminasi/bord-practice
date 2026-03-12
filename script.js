@@ -192,8 +192,7 @@ const bords = [
           "Onderkant van de lijn wijst naar de weg, zo kan je achterhalen aan welke kant van de weg (link/rechts) dit bord staat",
       },
       {
-        question:
-          "Aan welke kant rij je dit verkeersbord voorbij?",
+        question: "Aan welke kant rij je dit verkeersbord voorbij?",
         answer:
           "Met andere woorden: waar is je auto geplaatst als je het bord voorbij rijdt?",
       },
@@ -269,7 +268,7 @@ const bords = [
       {
         question: "Note:",
         answer:
-          "Bij dit bord moet je extra rekening houden met tegenliggers dan bij een bord met bocht naar rechtss",
+          "Bij dit bord moet je extra rekening houden met tegenliggers dan bij een bord met bocht naar rechts",
       },
     ],
   },
@@ -777,26 +776,22 @@ const bords = [
   },
   {
     image: "./borden/125.png",
-    betekenis:
-      "Parkeerverbod / Stilstaanverbod",
-      questions: [
+    betekenis: "Parkeerverbod / Stilstaanverbod",
+    questions: [
       {
         question: "Welke bord geeft een parkeerverbod aan?",
-        answer:
-          "Alleen bord met 1 streep ",
+        answer: "Alleen bord met 1 streep ",
       },
     ],
   },
   {
     image: "./borden/126.png",
-    betekenis:
-      "Het is koud (heeft niks te maken met koelvloeistof)",
+    betekenis: "Het is koud (heeft niks te maken met koelvloeistof)",
   },
   {
     image: "./borden/127.png",
-    betekenis:
-      "Bromfietsers moeten naar rechts",
-      questions: [
+    betekenis: "Bromfietsers moeten naar rechts",
+    questions: [
       {
         question: "Note:",
         answer:
