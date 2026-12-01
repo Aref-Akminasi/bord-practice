@@ -29,6 +29,13 @@ const bords = [
   {
     image: "./borden/13.png",
     betekenis: "Gesloten voor: trekkers",
+    questions: [
+      {
+        question: "Note:",
+        answer:
+          "Gesloten voor trekkers = Verboden voor langzaam rijdende voertuigen, bijv gehandicaptenvoertuigen",
+      },
+    ]
   },
   {
     image: "./borden/14.png",
